@@ -1,8 +1,6 @@
 <!--
   README do repositório especial de perfil: Eduardaregateiro/Eduardaregateiro
   A pixel-art.svg fica na raiz deste mesmo repositório (caminho relativo abaixo).
-  na linha do projeto "Portfólio interativo" (e a constante NETLIFY_URL em
-  src/config.ts do projeto do site).
 -->
 
 <div align="center">
